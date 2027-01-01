@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Few Questions...</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a href="index.html" class="brand">our little universe<span> ✳</span></a>
+    <a href="gallery.html" class="nav-link">Skip to next ↗</a>
+  </nav>
+
+  <main class="questions-screen">
+    <p class="eyebrow">CHAPTER 02 — A LITTLE INTERROGATION</p>
+
+    <h1>Let's see what<br><em>you've got.</em></h1>
+
+    <p class="question-intro">
+      Don't worry. There are no wrong answers.<br>
+      Well... technically, there are. 😌
+    </p>
+
+    <section class="question-card">
+      <p class="question-number">QUESTION 01 / 03</p>
+      <h2>Who's the luckier one here?</h2>
+
+      <div class="answer-options">
+        <button onclick="answerQuestion('me')">Obviously me 😎</button>
+        <button onclick="answerQuestion('you')">You, of course ❤️</button>
+        <button onclick="answerQuestion('both')">We're equally lucky 🥹</button>
+      </div>
+
+      <p id="answer-message" class="answer-message"></p>
+    </section>
+
+    <a href="gallery.html" class="enter-button question-next">
+      Survived? Continue <span>↗</span>
+    </a>
+  </main>
+
+  <footer class="page-footer">HONESTY IS APPRECIATED. FLATTERY IS ENCOURAGED.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
